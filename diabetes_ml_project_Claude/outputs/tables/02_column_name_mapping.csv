@@ -1,0 +1,10 @@
+original_header,standard_name
+Pregnancies,Pregnancies
+glucose_level (mg/dL),Glucose
+Blood Pressure,BloodPressure
+SKIN_THICKNESS,SkinThickness
+Insulin (mu U/ml),Insulin
+BMI,BMI
+Diabetes_Pedigree_Func,DiabetesPedigreeFunction
+Age,Age
+Outcome / Target,Outcome

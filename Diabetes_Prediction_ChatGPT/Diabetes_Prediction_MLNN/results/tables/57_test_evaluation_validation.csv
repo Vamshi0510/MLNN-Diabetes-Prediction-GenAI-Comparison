@@ -1,0 +1,11 @@
+Split,Model,Stage,Training_Medians_Verified,No_Missing_Test_Values,No_Train_Test_Overlap,Valid_Prediction_Count,Valid_Probability_Range,Confusion_Matrix_Total_Verified,Status
+80:20,Dummy Classifier,Baseline,True,True,True,True,True,True,PASS
+80:20,Random Forest,Baseline,True,True,True,True,True,True,PASS
+80:20,XGBoost,Baseline,True,True,True,True,True,True,PASS
+80:20,Random Forest,Optimised,True,True,True,True,True,True,PASS
+80:20,XGBoost,Optimised,True,True,True,True,True,True,PASS
+70:30,Dummy Classifier,Baseline,True,True,True,True,True,True,PASS
+70:30,Random Forest,Baseline,True,True,True,True,True,True,PASS
+70:30,XGBoost,Baseline,True,True,True,True,True,True,PASS
+70:30,Random Forest,Optimised,True,True,True,True,True,True,PASS
+70:30,XGBoost,Optimised,True,True,True,True,True,True,PASS

@@ -1,0 +1,34 @@
+{
+  "model": "XGBoost",
+  "selection_rule": "highest mean PR-AUC over repeated stratified splits, pooled over both ratios",
+  "hyperparameters_from_split": "80_20",
+  "hyperparameters": {
+    "imputer": "median_indicator",
+    "model__colsample_bytree": 0.8099025726528951,
+    "model__gamma": 2,
+    "model__learning_rate": 0.010715314115595202,
+    "model__max_depth": 4,
+    "model__min_child_weight": 5,
+    "model__n_estimators": 300,
+    "model__reg_alpha": 0.1,
+    "model__reg_lambda": 0.5939244392750263,
+    "model__scale_pos_weight": 1.8691588785046729,
+    "model__subsample": 0.7824279936868144
+  },
+  "decision_threshold": 0.51,
+  "threshold_rule": "maximum of 5-point smoothed F1 on out-of-fold predictions, grid 0.05 to 0.95",
+  "random_seed": 42,
+  "features": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age"
+  ],
+  "n_training_rows": 768,
+  "n_positive_rows": 268,
+  "model_file": "final_model.joblib"
+}

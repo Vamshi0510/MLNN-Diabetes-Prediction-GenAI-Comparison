@@ -1,0 +1,10 @@
+Column,Missing_Count,Missing_Percentage,Valid_Count,Data_Type
+Pregnancies,25,3.22,751,float64
+Glucose,39,5.03,737,float64
+BloodPressure,63,8.12,713,float64
+SkinThickness,230,29.64,546,float64
+Insulin,416,53.61,360,float64
+BMI,31,3.99,745,float64
+DiabetesPedigreeFunction,0,0.0,776,float64
+Age,1,0.13,775,float64
+Outcome,0,0.0,776,int64

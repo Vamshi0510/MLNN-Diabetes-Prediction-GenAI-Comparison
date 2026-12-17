@@ -1,0 +1,10 @@
+column,kind,token,count
+BMI,numeric_with_unit_string,kg/m2,58
+BMI,other_text,' missing ',21
+BloodPressure,numeric_with_unit_string,mmHg,67
+BloodPressure,other_text,'?',4
+Glucose,numeric_with_unit_string,mg/dL,66
+Glucose,other_text,'?',11
+Glucose,other_text,'missing',8
+Insulin,other_text,'zero',16
+Pregnancies,other_text,'? ',25

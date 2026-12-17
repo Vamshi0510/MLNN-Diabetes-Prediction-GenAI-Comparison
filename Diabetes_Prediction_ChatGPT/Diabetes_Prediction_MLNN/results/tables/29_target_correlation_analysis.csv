@@ -1,0 +1,9 @@
+Feature,Pearson_Correlation,Spearman_Correlation,Absolute_Pearson
+Glucose,0.5115,0.4864,0.5115
+Insulin,0.3696,0.4052,0.3696
+BMI,0.3232,0.3128,0.3232
+SkinThickness,0.2416,0.2534,0.2416
+Age,0.2335,0.2946,0.2335
+Pregnancies,0.2236,0.2002,0.2236
+BloodPressure,0.1904,0.2021,0.1904
+DiabetesPedigreeFunction,0.1446,0.1538,0.1446

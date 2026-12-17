@@ -1,0 +1,21 @@
+Implementation_Component,Result
+Original data records,776
+Final cleaned records,768
+Removed duplicate records,8
+Data retention percentage,98.97
+Original predictors,8
+Target classes,2
+Train-test configurations,2
+Cross-validation folds,5
+Baseline cross-validation fits,30
+Hyperparameter candidates,32
+Optimisation cross-validation fits,160
+Held-out model evaluations,10
+Recorded test predictions,1925
+Permutation evaluations,320
+Preferred classifier,XGBoost
+Preferred split,80:20
+Preferred validation ROC-AUC,0.8329
+Preferred test ROC-AUC,0.8083
+Preferred test F1-score,0.6667
+Preferred test recall,0.7222

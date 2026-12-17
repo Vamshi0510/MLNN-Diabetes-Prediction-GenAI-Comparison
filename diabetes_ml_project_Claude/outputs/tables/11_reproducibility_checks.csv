@@ -1,0 +1,7 @@
+check,max_abs_difference,status
+tuned RandomForest 80_20 test probabilities,1.1102230246251563e-16,PASS
+tuned XGBoost 80_20 test probabilities,1.1102230246251563e-16,PASS
+tuned RandomForest 70_30 test probabilities,9.714451465470121e-17,PASS
+tuned XGBoost 70_30 test probabilities,9.714451465470121e-17,PASS
+"final model rebuilt from configuration, all rows",0.0,PASS
+predict.py on typed data versus final model on treated data,1.1102230246251565e-16,PASS

@@ -1,0 +1,8 @@
+feature,missing_n,missing_pct_negative,missing_pct_positive,chi2_p_value
+Pregnancies,25,3.0,3.73,0.7405972367867778
+Glucose,39,5.0,5.22,1.0
+BloodPressure,63,8.0,8.58,0.8868809121130619
+SkinThickness,227,27.8,32.84,0.1691862946677942
+Insulin,410,52.0,55.97,0.32937617282084153
+BMI,30,3.6,4.48,0.6869758445386946
+Age,2,0.2,0.37,1.0

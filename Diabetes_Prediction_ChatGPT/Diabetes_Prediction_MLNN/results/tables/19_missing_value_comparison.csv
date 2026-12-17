@@ -1,0 +1,9 @@
+Feature,Original_Missing_Percentage,Standardised_Missing_Percentage,Final_Missing_Percentage,Final_Missing_Count,Final_Valid_Count
+Pregnancies,3.22,3.22,3.26,25,743
+Glucose,4.38,5.03,5.08,39,729
+BloodPressure,2.71,8.12,8.2,63,705
+SkinThickness,0.0,29.64,29.56,227,541
+Insulin,6.06,53.61,53.39,410,358
+BMI,2.71,3.99,3.91,30,738
+DiabetesPedigreeFunction,0.0,0.0,0.0,0,768
+Age,0.0,0.13,0.26,2,766

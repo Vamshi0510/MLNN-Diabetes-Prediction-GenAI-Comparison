@@ -1,0 +1,9 @@
+column,lower_limit,upper_limit,below_lower,of_which_zero,of_which_negative,above_upper,missing_nan
+Pregnancies,0.0,20.0,0,0,0,0,25
+Glucose,40.0,500.0,5,5,0,0,34
+BloodPressure,30.0,200.0,43,33,9,0,21
+SkinThickness,1.0,100.0,227,227,0,0,0
+Insulin,1.0,1000.0,363,363,0,0,47
+BMI,10.0,80.0,10,10,0,0,20
+DiabetesPedigreeFunction,0.0,5.0,0,0,0,0,0
+Age,18.0,100.0,1,0,1,1,0

@@ -1,0 +1,32 @@
+REPRODUCIBILITY GUIDE
+
+Environment: Google Colab
+Programming language: Python
+Random state: 42
+
+Required input:
+MLNN_assignment_data_2026A.xlsx
+
+Execution sequence:
+1. Environment setup and dataset loading
+2. Dataset structure and quality assessment
+3. Numerical and target standardisation
+4. Invalid value treatment and duplicate removal
+5. Stratified train-test splitting
+6. Exploratory data analysis
+7. Baseline classification
+8. Accelerated hyperparameter optimisation
+9. Held-out test evaluation
+10. Model interpretability
+11. Final implementation verification
+12. Project documentation
+13. Project packaging
+
+The original dataset SHA256 checksum is recorded below.
+
+Dataset SHA256:
+2ebd4e0a537735aef28b16509c9d0a053b90ffafb55f7833e9a26f9a95009b94
+
+All saved fitted pipelines reproduced the original predictions.
+The required package versions are recorded in requirements.txt.
+Execution times may vary across hardware and runtime configurations.

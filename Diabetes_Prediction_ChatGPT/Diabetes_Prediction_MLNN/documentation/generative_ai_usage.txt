@@ -1,0 +1,24 @@
+GENERATIVE AI USAGE RECORD
+
+AI tool: ChatGPT
+
+Purpose:
+Assistance with Python implementation, data cleaning,
+exploratory analysis, machine learning development,
+hyperparameter optimisation, performance evaluation,
+interpretability, reproducibility and documentation.
+
+Execution environment:
+Google Colab
+
+Implementation evidence:
+Actual notebook execution outputs, saved tables,
+generated visualisations and fitted model files.
+
+Independent Claude implementation:
+Pending.
+
+Comparative assessment:
+Pending genuine Claude execution results.
+
+No Claude metrics have been fabricated.

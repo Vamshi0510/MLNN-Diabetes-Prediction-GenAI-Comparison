@@ -1,0 +1,26 @@
+Final Held-Out Test Evaluation
+
+Baseline and optimised classifiers were evaluated on their
+corresponding held-out test partitions.
+
+The majority-class Dummy Classifier provides a reference benchmark.
+
+The default classification threshold was retained.
+No threshold optimisation was performed using test data.
+
+ROC-AUC was the primary model selection metric.
+Recall, specificity, precision, F1-score, balanced accuracy,
+average precision and MCC provide complementary evidence.
+
+Log loss and Brier score assess probabilistic prediction quality.
+Probability calibration was not performed.
+
+The preferred configuration was identified using cross-validation
+performance rather than the highest observed test score.
+
+The two split configurations share records and are not independent
+external validation experiments.
+
+Test results must not be used for subsequent hyperparameter tuning.
+
+The models are experimental and are not validated for clinical use.

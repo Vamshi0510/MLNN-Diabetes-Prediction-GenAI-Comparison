@@ -1,0 +1,14 @@
+Assessment,Result
+Original data records,776.0
+Numerical formats recovered previously,380.0
+Text insulin zero values resolved,16.0
+Physiologically impossible ages treated,1.0
+Duplicate records removed,8.0
+Final retained records,768.0
+Record retention percentage,98.97
+Remaining missing feature values,796.0
+Missing target values,0.0
+Remaining duplicate records,0.0
+Conflicting feature groups,0.0
+Predictor variables,8.0
+Target classes,2.0

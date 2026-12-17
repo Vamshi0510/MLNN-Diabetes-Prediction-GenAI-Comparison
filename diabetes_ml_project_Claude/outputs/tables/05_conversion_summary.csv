@@ -1,0 +1,9 @@
+column,reason,cells_set_to_nan
+Age,above_100,1
+Age,below_18,1
+BMI,zero_invalid,10
+BloodPressure,sentinel_-999,9
+BloodPressure,zero_invalid,33
+Glucose,zero_invalid,5
+Insulin,zero_invalid,363
+SkinThickness,zero_invalid,227

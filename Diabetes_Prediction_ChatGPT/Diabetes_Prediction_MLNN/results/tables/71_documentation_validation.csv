@@ -1,0 +1,7 @@
+Document,Exists,Size_Bytes,Status
+README.md,True,7818,PASS
+.gitignore,True,146,PASS
+requirements.txt,True,127,PASS
+reproducibility_guide.txt,True,951,PASS
+preferred_model_metadata.json,True,891,PASS
+generative_ai_usage.txt,True,581,PASS

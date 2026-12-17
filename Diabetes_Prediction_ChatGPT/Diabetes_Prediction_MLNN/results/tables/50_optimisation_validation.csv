@@ -1,0 +1,5 @@
+Split,Model,Training_Medians_Verified,Missing_Indicators_Verified,No_Missing_Transformed_Values,Train_Test_Index_Separation,Status
+80:20,Random Forest,True,True,True,True,PASS
+80:20,XGBoost,True,True,True,True,PASS
+70:30,Random Forest,True,True,True,True,PASS
+70:30,XGBoost,True,True,True,True,PASS

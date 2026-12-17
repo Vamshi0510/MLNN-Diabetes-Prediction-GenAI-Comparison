@@ -1,0 +1,11 @@
+Split,Model,Stage,True_Negative,False_Positive,False_Negative,True_Positive
+80:20,Dummy Classifier,Baseline,100,0,54,0
+80:20,Random Forest,Baseline,82,18,22,32
+80:20,XGBoost,Baseline,82,18,22,32
+80:20,Random Forest,Optimised,84,16,27,27
+80:20,XGBoost,Optimised,76,24,15,39
+70:30,Dummy Classifier,Baseline,150,0,81,0
+70:30,Random Forest,Baseline,127,23,36,45
+70:30,XGBoost,Baseline,123,27,34,47
+70:30,Random Forest,Optimised,128,22,42,39
+70:30,XGBoost,Optimised,118,32,26,55

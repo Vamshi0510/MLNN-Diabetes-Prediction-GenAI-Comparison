@@ -1,0 +1,6 @@
+,Glucose,BloodPressure,SkinThickness,Insulin,BMI
+Glucose,5,0,0,4,0
+BloodPressure,0,33,31,32,6
+SkinThickness,0,31,227,219,8
+Insulin,4,32,219,363,9
+BMI,0,6,8,9,10

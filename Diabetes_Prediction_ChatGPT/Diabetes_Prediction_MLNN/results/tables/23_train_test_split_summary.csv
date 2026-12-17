@@ -1,0 +1,3 @@
+Split,Training_Records,Testing_Records,Total_Records,Training_Percentage,Testing_Percentage,Random_State
+80:20,614,154,768,79.95,20.05,42
+70:30,537,231,768,69.92,30.08,42

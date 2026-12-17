@@ -1,0 +1,9 @@
+split,model,imputation,count,mean,max
+70_30,RandomForest,median_indicator,8,0.7192,0.7321
+70_30,RandomForest,native_nan,7,0.7198,0.7299
+70_30,XGBoost,median_indicator,10,0.7192,0.7383
+70_30,XGBoost,native_nan,5,0.7048,0.7138
+80_20,RandomForest,median_indicator,8,0.7308,0.7406
+80_20,RandomForest,native_nan,7,0.7293,0.7403
+80_20,XGBoost,median_indicator,10,0.7301,0.7414
+80_20,XGBoost,native_nan,5,0.7203,0.728

@@ -1,0 +1,9 @@
+Column,Original_Missing,Recovered_Numerical_Values,Unresolved_Values,Valid_Numerical_Values,Missing_After_Conversion
+Pregnancies,25,43,0,751,25
+Glucose,34,66,0,742,34
+BloodPressure,21,67,0,755,21
+SkinThickness,0,0,0,776,0
+Insulin,47,0,16,713,63
+BMI,21,85,0,755,21
+DiabetesPedigreeFunction,0,119,0,776,0
+Age,0,0,0,776,0

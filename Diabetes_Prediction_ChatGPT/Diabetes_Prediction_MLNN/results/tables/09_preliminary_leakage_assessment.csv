@@ -1,0 +1,9 @@
+Assessment,Result
+Target excluded from feature list,PASS
+Number of predictor columns,8
+Constant predictor columns,[]
+Duplicate records assessed,YES
+Train-test splitting performed,NO
+Missing value imputation performed,NO
+Feature scaling performed,NO
+Model training performed,NO

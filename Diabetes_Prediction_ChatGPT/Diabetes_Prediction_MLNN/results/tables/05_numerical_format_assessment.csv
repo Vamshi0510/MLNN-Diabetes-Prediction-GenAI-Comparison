@@ -1,0 +1,9 @@
+Column,Quoted_Values,Comma_Values,Text_or_Unit_Values,Direct_Conversion_Failures,Direct_Numeric_Zeros,Direct_Negative_Values
+Pregnancies,43,0,0,43,103,0
+Glucose,0,0,66,66,5,0
+BloodPressure,0,0,67,67,31,9
+SkinThickness,0,0,0,0,230,0
+Insulin,0,0,16,16,353,0
+BMI,0,27,58,85,9,0
+DiabetesPedigreeFunction,37,82,0,119,0,0
+Age,0,0,0,0,0,1

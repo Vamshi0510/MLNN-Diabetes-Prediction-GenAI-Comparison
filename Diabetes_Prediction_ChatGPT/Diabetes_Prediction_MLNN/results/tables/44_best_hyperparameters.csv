@@ -1,0 +1,31 @@
+Split,Model,Parameter,Selected_Value
+80:20,Random Forest,n_estimators,80
+80:20,Random Forest,min_samples_split,5
+80:20,Random Forest,min_samples_leaf,6
+80:20,Random Forest,max_features,sqrt
+80:20,Random Forest,max_depth,10
+80:20,Random Forest,class_weight,None
+80:20,XGBoost,subsample,0.8
+80:20,XGBoost,scale_pos_weight,1.5
+80:20,XGBoost,reg_lambda,10
+80:20,XGBoost,reg_alpha,0.5
+80:20,XGBoost,n_estimators,150
+80:20,XGBoost,min_child_weight,3
+80:20,XGBoost,max_depth,3
+80:20,XGBoost,learning_rate,0.03
+80:20,XGBoost,colsample_bytree,0.8
+70:30,Random Forest,n_estimators,80
+70:30,Random Forest,min_samples_split,5
+70:30,Random Forest,min_samples_leaf,6
+70:30,Random Forest,max_features,sqrt
+70:30,Random Forest,max_depth,10
+70:30,Random Forest,class_weight,None
+70:30,XGBoost,subsample,0.8
+70:30,XGBoost,scale_pos_weight,1.5
+70:30,XGBoost,reg_lambda,10
+70:30,XGBoost,reg_alpha,0.5
+70:30,XGBoost,n_estimators,150
+70:30,XGBoost,min_child_weight,3
+70:30,XGBoost,max_depth,3
+70:30,XGBoost,learning_rate,0.03
+70:30,XGBoost,colsample_bytree,0.8

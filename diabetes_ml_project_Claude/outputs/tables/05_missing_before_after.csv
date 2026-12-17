@@ -1,0 +1,9 @@
+,nan_before,nan_after,percent_after
+Pregnancies,25,25,3.26
+Glucose,34,39,5.08
+BloodPressure,21,63,8.2
+SkinThickness,0,227,29.56
+Insulin,47,410,53.39
+BMI,20,30,3.91
+DiabetesPedigreeFunction,0,0,0.0
+Age,0,2,0.26

@@ -1,0 +1,9 @@
+Split,Partition,Outcome,Class,Frequency,Percentage
+80:20,Training,0,Negative,400,65.15
+80:20,Training,1,Positive,214,34.85
+80:20,Testing,0,Negative,100,64.94
+80:20,Testing,1,Positive,54,35.06
+70:30,Training,0,Negative,350,65.18
+70:30,Training,1,Positive,187,34.82
+70:30,Testing,0,Negative,150,64.94
+70:30,Testing,1,Positive,81,35.06

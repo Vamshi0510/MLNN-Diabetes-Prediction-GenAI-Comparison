@@ -1,0 +1,10 @@
+Column,Data_Type,Total_Records,Actual_Missing,Text_Missing,Total_Missing,Missing_Percentage,Unique_Values
+Pregnancies,object,776,0,25,25,3.22,31
+Glucose,object,776,15,19,34,4.38,181
+BloodPressure,object,776,17,4,21,2.71,75
+SkinThickness,object,776,0,0,0,0.0,51
+Insulin,object,776,47,0,47,6.06,177
+BMI,object,776,0,21,21,2.71,307
+DiabetesPedigreeFunction,object,776,0,0,0,0.0,563
+Age,object,776,0,0,0,0.0,54
+Outcome,object,776,0,0,0,0.0,12

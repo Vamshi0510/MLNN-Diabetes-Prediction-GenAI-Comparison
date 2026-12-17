@@ -1,0 +1,6 @@
+set,split,rows,positive_percent
+full_data,all,768,34.9
+train,80_20,614,34.85
+test,80_20,154,35.06
+train,70_30,537,34.82
+test,70_30,231,35.06

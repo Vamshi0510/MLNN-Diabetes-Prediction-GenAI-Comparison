@@ -1,0 +1,13 @@
+Exploratory Data Analysis
+
+Exploratory analysis uses the intersection of both training partitions.
+Neither test partition is included in this analysis.
+Descriptive statistics use available non-missing observations.
+Pearson and Spearman correlations use pairwise available observations.
+Correlation observation counts are recorded separately.
+Correlations indicate associations rather than causal relationships.
+Potential outliers are identified using the interquartile range method.
+Statistical outliers are retained because they may represent valid clinical variation.
+All eight predictors are retained for baseline model development.
+Missing value indicators will be considered within model pipelines.
+No imputation, scaling or feature selection is fitted during exploratory analysis.

@@ -1,0 +1,17 @@
+Baseline Model Development
+
+Random Forest and XGBoost are evaluated under identical partitions.
+A majority-class Dummy Classifier provides a reference benchmark.
+Median imputation is fitted separately within each cross-validation fold.
+Missing value indicators preserve information about unavailable measurements.
+All eight original predictors are retained.
+No feature scaling is applied because both classifiers are tree-based.
+No oversampling or undersampling is performed.
+ROC-AUC is the primary hyperparameter optimisation metric.
+Recall, specificity, F1-score, balanced accuracy and average precision
+provide complementary measures for the imbalanced classification problem.
+Matthews correlation coefficient provides an additional balanced measure.
+Training and validation performance gaps are recorded to assess overfitting.
+Baseline hyperparameters are not selected using test performance.
+Neither test partition is used during baseline model evaluation.
+The saved pipeline definitions are unfitted templates, not deployment models.

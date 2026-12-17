@@ -1,0 +1,9 @@
+Column,Negative_Values,Invalid_Zero_Values,Invalid_Fractional_Values,Total_Invalid_Values,Missing_Before_Treatment,Missing_After_Treatment
+Pregnancies,0,0,0,0,25,25
+Glucose,0,5,0,5,34,39
+BloodPressure,9,33,0,42,21,63
+SkinThickness,0,230,0,230,0,230
+Insulin,0,353,0,353,63,416
+BMI,0,10,0,10,21,31
+DiabetesPedigreeFunction,0,0,0,0,0,0
+Age,1,0,0,1,0,1

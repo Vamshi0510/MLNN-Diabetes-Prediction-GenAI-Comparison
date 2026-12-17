@@ -1,0 +1,61 @@
+Split,Model,Transformed_Feature,Original_Feature,Feature_Type,Importance
+70:30,Random Forest,Glucose,Glucose,Original Measurement,0.3338515252396296
+70:30,Random Forest,BMI,BMI,Original Measurement,0.16159288840572963
+70:30,Random Forest,Age,Age,Original Measurement,0.13760700728493735
+70:30,Random Forest,DiabetesPedigreeFunction,DiabetesPedigreeFunction,Original Measurement,0.08479103423868135
+70:30,Random Forest,Pregnancies,Pregnancies,Original Measurement,0.0699077779054266
+70:30,Random Forest,Insulin,Insulin,Original Measurement,0.06929467624575103
+70:30,Random Forest,BloodPressure,BloodPressure,Original Measurement,0.062214944398802874
+70:30,Random Forest,SkinThickness,SkinThickness,Original Measurement,0.059117459684229025
+70:30,Random Forest,missingindicator_SkinThickness,SkinThickness,Missing Indicator,0.008826193901789894
+70:30,Random Forest,missingindicator_Insulin,Insulin,Missing Indicator,0.008102913341910494
+70:30,Random Forest,missingindicator_BloodPressure,BloodPressure,Missing Indicator,0.0021785141357151183
+70:30,Random Forest,missingindicator_Glucose,Glucose,Missing Indicator,0.001662832646017622
+70:30,Random Forest,missingindicator_BMI,BMI,Missing Indicator,0.0007523148088746313
+70:30,Random Forest,missingindicator_Pregnancies,Pregnancies,Missing Indicator,9.99177625047873e-05
+70:30,Random Forest,missingindicator_Age,Age,Missing Indicator,0.0
+70:30,XGBoost,Glucose,Glucose,Original Measurement,0.28737354278564453
+70:30,XGBoost,BMI,BMI,Original Measurement,0.11816289275884628
+70:30,XGBoost,Age,Age,Original Measurement,0.1161569356918335
+70:30,XGBoost,Insulin,Insulin,Original Measurement,0.10240504145622253
+70:30,XGBoost,Pregnancies,Pregnancies,Original Measurement,0.0812956765294075
+70:30,XGBoost,DiabetesPedigreeFunction,DiabetesPedigreeFunction,Original Measurement,0.06947610527276993
+70:30,XGBoost,SkinThickness,SkinThickness,Original Measurement,0.05741095170378685
+70:30,XGBoost,BloodPressure,BloodPressure,Original Measurement,0.04988253116607666
+70:30,XGBoost,missingindicator_Insulin,Insulin,Missing Indicator,0.04782288521528244
+70:30,XGBoost,missingindicator_Glucose,Glucose,Missing Indicator,0.03609870746731758
+70:30,XGBoost,missingindicator_SkinThickness,SkinThickness,Missing Indicator,0.03391467407345772
+70:30,XGBoost,missingindicator_Pregnancies,Pregnancies,Missing Indicator,0.0
+70:30,XGBoost,missingindicator_BloodPressure,BloodPressure,Missing Indicator,0.0
+70:30,XGBoost,missingindicator_BMI,BMI,Missing Indicator,0.0
+70:30,XGBoost,missingindicator_Age,Age,Missing Indicator,0.0
+80:20,Random Forest,Glucose,Glucose,Original Measurement,0.3567921671824188
+80:20,Random Forest,BMI,BMI,Original Measurement,0.155691852067606
+80:20,Random Forest,Age,Age,Original Measurement,0.12416034827881962
+80:20,Random Forest,DiabetesPedigreeFunction,DiabetesPedigreeFunction,Original Measurement,0.08664319392318248
+80:20,Random Forest,Insulin,Insulin,Original Measurement,0.07710527352986883
+80:20,Random Forest,SkinThickness,SkinThickness,Original Measurement,0.07165805529612725
+80:20,Random Forest,Pregnancies,Pregnancies,Original Measurement,0.05283261336091324
+80:20,Random Forest,BloodPressure,BloodPressure,Original Measurement,0.0520254785167628
+80:20,Random Forest,missingindicator_SkinThickness,SkinThickness,Missing Indicator,0.007860361782599155
+80:20,Random Forest,missingindicator_Insulin,Insulin,Missing Indicator,0.007438892195447398
+80:20,Random Forest,missingindicator_BloodPressure,BloodPressure,Missing Indicator,0.003543575932420341
+80:20,Random Forest,missingindicator_Glucose,Glucose,Missing Indicator,0.0027351811330298082
+80:20,Random Forest,missingindicator_BMI,BMI,Missing Indicator,0.0008331875871631306
+80:20,Random Forest,missingindicator_Pregnancies,Pregnancies,Missing Indicator,0.000679819213641073
+80:20,Random Forest,missingindicator_Age,Age,Missing Indicator,0.0
+80:20,XGBoost,Glucose,Glucose,Original Measurement,0.27988556027412415
+80:20,XGBoost,BMI,BMI,Original Measurement,0.12602479755878448
+80:20,XGBoost,missingindicator_Glucose,Glucose,Missing Indicator,0.10916135460138321
+80:20,XGBoost,Age,Age,Original Measurement,0.09704897552728653
+80:20,XGBoost,Insulin,Insulin,Original Measurement,0.09036745131015778
+80:20,XGBoost,Pregnancies,Pregnancies,Original Measurement,0.0798586755990982
+80:20,XGBoost,DiabetesPedigreeFunction,DiabetesPedigreeFunction,Original Measurement,0.06977741420269012
+80:20,XGBoost,SkinThickness,SkinThickness,Original Measurement,0.06827306747436523
+80:20,XGBoost,BloodPressure,BloodPressure,Original Measurement,0.04529859125614166
+80:20,XGBoost,missingindicator_SkinThickness,SkinThickness,Missing Indicator,0.02460693009197712
+80:20,XGBoost,missingindicator_Insulin,Insulin,Missing Indicator,0.009697075933218002
+80:20,XGBoost,missingindicator_Pregnancies,Pregnancies,Missing Indicator,0.0
+80:20,XGBoost,missingindicator_BloodPressure,BloodPressure,Missing Indicator,0.0
+80:20,XGBoost,missingindicator_BMI,BMI,Missing Indicator,0.0
+80:20,XGBoost,missingindicator_Age,Age,Missing Indicator,0.0

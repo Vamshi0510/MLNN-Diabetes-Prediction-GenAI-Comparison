@@ -1,0 +1,2 @@
+Split,Model,Stage,Training_Records,Testing_Records,Accuracy,Balanced_Accuracy,Precision,Recall,Specificity,F1_Score,ROC_AUC,Average_Precision,MCC,Log_Loss,Brier_Score,True_Negative,False_Positive,False_Negative,True_Positive,Fit_Time_Seconds,Prediction_Time_Seconds
+80:20,XGBoost,Optimised,614,154,0.7467532467532467,0.741111111111111,0.6190476190476191,0.7222222222222222,0.76,0.6666666666666666,0.8083333333333333,0.7112453484369681,0.46800784077976626,0.5176630377182132,0.17375746009970802,76,24,15,39,0.07555603981018066,0.014275164000082441

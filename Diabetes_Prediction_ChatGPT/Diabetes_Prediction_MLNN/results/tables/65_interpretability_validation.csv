@@ -1,0 +1,5 @@
+Split,Model,Feature_Count_Verified,Finite_Importance_Values,Importance_Sum_Verified,All_Original_Features_Analysed,Predictions_Unchanged,Status
+80:20,Random Forest,True,True,True,True,True,PASS
+80:20,XGBoost,True,True,True,True,True,PASS
+70:30,Random Forest,True,True,True,True,True,PASS
+70:30,XGBoost,True,True,True,True,True,PASS

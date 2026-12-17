@@ -1,0 +1,241 @@
+Split,Model,Fold,Feature,Training_Median
+80:20,Dummy Classifier,1,Pregnancies,3.0
+80:20,Dummy Classifier,1,Glucose,117.0
+80:20,Dummy Classifier,1,BloodPressure,72.0
+80:20,Dummy Classifier,1,SkinThickness,29.0
+80:20,Dummy Classifier,1,Insulin,125.5
+80:20,Dummy Classifier,1,BMI,32.4
+80:20,Dummy Classifier,1,DiabetesPedigreeFunction,0.389
+80:20,Dummy Classifier,1,Age,30.0
+80:20,Dummy Classifier,2,Pregnancies,3.0
+80:20,Dummy Classifier,2,Glucose,116.0
+80:20,Dummy Classifier,2,BloodPressure,72.0
+80:20,Dummy Classifier,2,SkinThickness,29.0
+80:20,Dummy Classifier,2,Insulin,126.0
+80:20,Dummy Classifier,2,BMI,32.4
+80:20,Dummy Classifier,2,DiabetesPedigreeFunction,0.378
+80:20,Dummy Classifier,2,Age,29.0
+80:20,Dummy Classifier,3,Pregnancies,3.0
+80:20,Dummy Classifier,3,Glucose,116.0
+80:20,Dummy Classifier,3,BloodPressure,72.0
+80:20,Dummy Classifier,3,SkinThickness,29.0
+80:20,Dummy Classifier,3,Insulin,126.0
+80:20,Dummy Classifier,3,BMI,32.3
+80:20,Dummy Classifier,3,DiabetesPedigreeFunction,0.381
+80:20,Dummy Classifier,3,Age,30.0
+80:20,Dummy Classifier,4,Pregnancies,3.0
+80:20,Dummy Classifier,4,Glucose,117.0
+80:20,Dummy Classifier,4,BloodPressure,72.0
+80:20,Dummy Classifier,4,SkinThickness,30.0
+80:20,Dummy Classifier,4,Insulin,126.0
+80:20,Dummy Classifier,4,BMI,32.4
+80:20,Dummy Classifier,4,DiabetesPedigreeFunction,0.38
+80:20,Dummy Classifier,4,Age,29.0
+80:20,Dummy Classifier,5,Pregnancies,3.0
+80:20,Dummy Classifier,5,Glucose,116.0
+80:20,Dummy Classifier,5,BloodPressure,71.0
+80:20,Dummy Classifier,5,SkinThickness,29.0
+80:20,Dummy Classifier,5,Insulin,125.0
+80:20,Dummy Classifier,5,BMI,32.4
+80:20,Dummy Classifier,5,DiabetesPedigreeFunction,0.3885
+80:20,Dummy Classifier,5,Age,29.0
+80:20,Random Forest,1,Pregnancies,3.0
+80:20,Random Forest,1,Glucose,117.0
+80:20,Random Forest,1,BloodPressure,72.0
+80:20,Random Forest,1,SkinThickness,29.0
+80:20,Random Forest,1,Insulin,125.5
+80:20,Random Forest,1,BMI,32.4
+80:20,Random Forest,1,DiabetesPedigreeFunction,0.389
+80:20,Random Forest,1,Age,30.0
+80:20,Random Forest,2,Pregnancies,3.0
+80:20,Random Forest,2,Glucose,116.0
+80:20,Random Forest,2,BloodPressure,72.0
+80:20,Random Forest,2,SkinThickness,29.0
+80:20,Random Forest,2,Insulin,126.0
+80:20,Random Forest,2,BMI,32.4
+80:20,Random Forest,2,DiabetesPedigreeFunction,0.378
+80:20,Random Forest,2,Age,29.0
+80:20,Random Forest,3,Pregnancies,3.0
+80:20,Random Forest,3,Glucose,116.0
+80:20,Random Forest,3,BloodPressure,72.0
+80:20,Random Forest,3,SkinThickness,29.0
+80:20,Random Forest,3,Insulin,126.0
+80:20,Random Forest,3,BMI,32.3
+80:20,Random Forest,3,DiabetesPedigreeFunction,0.381
+80:20,Random Forest,3,Age,30.0
+80:20,Random Forest,4,Pregnancies,3.0
+80:20,Random Forest,4,Glucose,117.0
+80:20,Random Forest,4,BloodPressure,72.0
+80:20,Random Forest,4,SkinThickness,30.0
+80:20,Random Forest,4,Insulin,126.0
+80:20,Random Forest,4,BMI,32.4
+80:20,Random Forest,4,DiabetesPedigreeFunction,0.38
+80:20,Random Forest,4,Age,29.0
+80:20,Random Forest,5,Pregnancies,3.0
+80:20,Random Forest,5,Glucose,116.0
+80:20,Random Forest,5,BloodPressure,71.0
+80:20,Random Forest,5,SkinThickness,29.0
+80:20,Random Forest,5,Insulin,125.0
+80:20,Random Forest,5,BMI,32.4
+80:20,Random Forest,5,DiabetesPedigreeFunction,0.3885
+80:20,Random Forest,5,Age,29.0
+80:20,XGBoost,1,Pregnancies,3.0
+80:20,XGBoost,1,Glucose,117.0
+80:20,XGBoost,1,BloodPressure,72.0
+80:20,XGBoost,1,SkinThickness,29.0
+80:20,XGBoost,1,Insulin,125.5
+80:20,XGBoost,1,BMI,32.4
+80:20,XGBoost,1,DiabetesPedigreeFunction,0.389
+80:20,XGBoost,1,Age,30.0
+80:20,XGBoost,2,Pregnancies,3.0
+80:20,XGBoost,2,Glucose,116.0
+80:20,XGBoost,2,BloodPressure,72.0
+80:20,XGBoost,2,SkinThickness,29.0
+80:20,XGBoost,2,Insulin,126.0
+80:20,XGBoost,2,BMI,32.4
+80:20,XGBoost,2,DiabetesPedigreeFunction,0.378
+80:20,XGBoost,2,Age,29.0
+80:20,XGBoost,3,Pregnancies,3.0
+80:20,XGBoost,3,Glucose,116.0
+80:20,XGBoost,3,BloodPressure,72.0
+80:20,XGBoost,3,SkinThickness,29.0
+80:20,XGBoost,3,Insulin,126.0
+80:20,XGBoost,3,BMI,32.3
+80:20,XGBoost,3,DiabetesPedigreeFunction,0.381
+80:20,XGBoost,3,Age,30.0
+80:20,XGBoost,4,Pregnancies,3.0
+80:20,XGBoost,4,Glucose,117.0
+80:20,XGBoost,4,BloodPressure,72.0
+80:20,XGBoost,4,SkinThickness,30.0
+80:20,XGBoost,4,Insulin,126.0
+80:20,XGBoost,4,BMI,32.4
+80:20,XGBoost,4,DiabetesPedigreeFunction,0.38
+80:20,XGBoost,4,Age,29.0
+80:20,XGBoost,5,Pregnancies,3.0
+80:20,XGBoost,5,Glucose,116.0
+80:20,XGBoost,5,BloodPressure,71.0
+80:20,XGBoost,5,SkinThickness,29.0
+80:20,XGBoost,5,Insulin,125.0
+80:20,XGBoost,5,BMI,32.4
+80:20,XGBoost,5,DiabetesPedigreeFunction,0.3885
+80:20,XGBoost,5,Age,29.0
+70:30,Dummy Classifier,1,Pregnancies,3.0
+70:30,Dummy Classifier,1,Glucose,116.0
+70:30,Dummy Classifier,1,BloodPressure,72.0
+70:30,Dummy Classifier,1,SkinThickness,29.0
+70:30,Dummy Classifier,1,Insulin,128.0
+70:30,Dummy Classifier,1,BMI,32.15
+70:30,Dummy Classifier,1,DiabetesPedigreeFunction,0.385
+70:30,Dummy Classifier,1,Age,29.0
+70:30,Dummy Classifier,2,Pregnancies,3.0
+70:30,Dummy Classifier,2,Glucose,117.0
+70:30,Dummy Classifier,2,BloodPressure,72.0
+70:30,Dummy Classifier,2,SkinThickness,29.0
+70:30,Dummy Classifier,2,Insulin,126.0
+70:30,Dummy Classifier,2,BMI,32.4
+70:30,Dummy Classifier,2,DiabetesPedigreeFunction,0.37
+70:30,Dummy Classifier,2,Age,29.0
+70:30,Dummy Classifier,3,Pregnancies,3.0
+70:30,Dummy Classifier,3,Glucose,116.0
+70:30,Dummy Classifier,3,BloodPressure,72.0
+70:30,Dummy Classifier,3,SkinThickness,29.0
+70:30,Dummy Classifier,3,Insulin,125.0
+70:30,Dummy Classifier,3,BMI,32.349999999999994
+70:30,Dummy Classifier,3,DiabetesPedigreeFunction,0.391
+70:30,Dummy Classifier,3,Age,29.0
+70:30,Dummy Classifier,4,Pregnancies,3.0
+70:30,Dummy Classifier,4,Glucose,117.0
+70:30,Dummy Classifier,4,BloodPressure,72.0
+70:30,Dummy Classifier,4,SkinThickness,29.0
+70:30,Dummy Classifier,4,Insulin,130.0
+70:30,Dummy Classifier,4,BMI,32.8
+70:30,Dummy Classifier,4,DiabetesPedigreeFunction,0.39
+70:30,Dummy Classifier,4,Age,31.0
+70:30,Dummy Classifier,5,Pregnancies,3.0
+70:30,Dummy Classifier,5,Glucose,116.0
+70:30,Dummy Classifier,5,BloodPressure,72.0
+70:30,Dummy Classifier,5,SkinThickness,29.0
+70:30,Dummy Classifier,5,Insulin,125.5
+70:30,Dummy Classifier,5,BMI,32.5
+70:30,Dummy Classifier,5,DiabetesPedigreeFunction,0.389
+70:30,Dummy Classifier,5,Age,29.0
+70:30,Random Forest,1,Pregnancies,3.0
+70:30,Random Forest,1,Glucose,116.0
+70:30,Random Forest,1,BloodPressure,72.0
+70:30,Random Forest,1,SkinThickness,29.0
+70:30,Random Forest,1,Insulin,128.0
+70:30,Random Forest,1,BMI,32.15
+70:30,Random Forest,1,DiabetesPedigreeFunction,0.385
+70:30,Random Forest,1,Age,29.0
+70:30,Random Forest,2,Pregnancies,3.0
+70:30,Random Forest,2,Glucose,117.0
+70:30,Random Forest,2,BloodPressure,72.0
+70:30,Random Forest,2,SkinThickness,29.0
+70:30,Random Forest,2,Insulin,126.0
+70:30,Random Forest,2,BMI,32.4
+70:30,Random Forest,2,DiabetesPedigreeFunction,0.37
+70:30,Random Forest,2,Age,29.0
+70:30,Random Forest,3,Pregnancies,3.0
+70:30,Random Forest,3,Glucose,116.0
+70:30,Random Forest,3,BloodPressure,72.0
+70:30,Random Forest,3,SkinThickness,29.0
+70:30,Random Forest,3,Insulin,125.0
+70:30,Random Forest,3,BMI,32.349999999999994
+70:30,Random Forest,3,DiabetesPedigreeFunction,0.391
+70:30,Random Forest,3,Age,29.0
+70:30,Random Forest,4,Pregnancies,3.0
+70:30,Random Forest,4,Glucose,117.0
+70:30,Random Forest,4,BloodPressure,72.0
+70:30,Random Forest,4,SkinThickness,29.0
+70:30,Random Forest,4,Insulin,130.0
+70:30,Random Forest,4,BMI,32.8
+70:30,Random Forest,4,DiabetesPedigreeFunction,0.39
+70:30,Random Forest,4,Age,31.0
+70:30,Random Forest,5,Pregnancies,3.0
+70:30,Random Forest,5,Glucose,116.0
+70:30,Random Forest,5,BloodPressure,72.0
+70:30,Random Forest,5,SkinThickness,29.0
+70:30,Random Forest,5,Insulin,125.5
+70:30,Random Forest,5,BMI,32.5
+70:30,Random Forest,5,DiabetesPedigreeFunction,0.389
+70:30,Random Forest,5,Age,29.0
+70:30,XGBoost,1,Pregnancies,3.0
+70:30,XGBoost,1,Glucose,116.0
+70:30,XGBoost,1,BloodPressure,72.0
+70:30,XGBoost,1,SkinThickness,29.0
+70:30,XGBoost,1,Insulin,128.0
+70:30,XGBoost,1,BMI,32.15
+70:30,XGBoost,1,DiabetesPedigreeFunction,0.385
+70:30,XGBoost,1,Age,29.0
+70:30,XGBoost,2,Pregnancies,3.0
+70:30,XGBoost,2,Glucose,117.0
+70:30,XGBoost,2,BloodPressure,72.0
+70:30,XGBoost,2,SkinThickness,29.0
+70:30,XGBoost,2,Insulin,126.0
+70:30,XGBoost,2,BMI,32.4
+70:30,XGBoost,2,DiabetesPedigreeFunction,0.37
+70:30,XGBoost,2,Age,29.0
+70:30,XGBoost,3,Pregnancies,3.0
+70:30,XGBoost,3,Glucose,116.0
+70:30,XGBoost,3,BloodPressure,72.0
+70:30,XGBoost,3,SkinThickness,29.0
+70:30,XGBoost,3,Insulin,125.0
+70:30,XGBoost,3,BMI,32.349999999999994
+70:30,XGBoost,3,DiabetesPedigreeFunction,0.391
+70:30,XGBoost,3,Age,29.0
+70:30,XGBoost,4,Pregnancies,3.0
+70:30,XGBoost,4,Glucose,117.0
+70:30,XGBoost,4,BloodPressure,72.0
+70:30,XGBoost,4,SkinThickness,29.0
+70:30,XGBoost,4,Insulin,130.0
+70:30,XGBoost,4,BMI,32.8
+70:30,XGBoost,4,DiabetesPedigreeFunction,0.39
+70:30,XGBoost,4,Age,31.0
+70:30,XGBoost,5,Pregnancies,3.0
+70:30,XGBoost,5,Glucose,116.0
+70:30,XGBoost,5,BloodPressure,72.0
+70:30,XGBoost,5,SkinThickness,29.0
+70:30,XGBoost,5,Insulin,125.5
+70:30,XGBoost,5,BMI,32.5
+70:30,XGBoost,5,DiabetesPedigreeFunction,0.389
+70:30,XGBoost,5,Age,29.0

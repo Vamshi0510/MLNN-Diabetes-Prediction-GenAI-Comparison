@@ -1,0 +1,2 @@
+raw_row_id,Pregnancies,Glucose,BloodPressure,SkinThickness,Insulin,BMI,DiabetesPedigreeFunction,Age,Outcome,flagged_column
+13,10.0,139.0,80.0,0.0,0.0,27.1,1.441,500,0,Age

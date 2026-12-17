@@ -1,0 +1,14 @@
+Evaluation Protocol
+
+Two stratified train-test configurations are used.
+The configurations are 80:20 and 70:30.
+Random state 42 is used for reproducibility.
+Both classifiers will use identical partitions within each configuration.
+Five-fold stratified cross-validation will use training data only.
+Missing value imputation will be fitted within model pipelines.
+Hyperparameter optimisation will exclude the corresponding test partition.
+Test data will not be used for feature selection or threshold optimisation.
+Exploratory analysis will focus on training data.
+The two split experiments are not independent external validations.
+Performance differences will be interpreted descriptively.
+Patient-level independence cannot be verified without patient identifiers.

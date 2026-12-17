@@ -1,0 +1,31 @@
+Split,Model,Fold,Training_Medians_Verified,Missing_Indicators_Verified,Training_Missing_After_Imputation,Validation_Missing_After_Imputation,Original_Features,Transformed_Features,Status
+80:20,Dummy Classifier,1,True,True,0,0,8,15,PASS
+80:20,Dummy Classifier,2,True,True,0,0,8,15,PASS
+80:20,Dummy Classifier,3,True,True,0,0,8,15,PASS
+80:20,Dummy Classifier,4,True,True,0,0,8,15,PASS
+80:20,Dummy Classifier,5,True,True,0,0,8,14,PASS
+80:20,Random Forest,1,True,True,0,0,8,15,PASS
+80:20,Random Forest,2,True,True,0,0,8,15,PASS
+80:20,Random Forest,3,True,True,0,0,8,15,PASS
+80:20,Random Forest,4,True,True,0,0,8,15,PASS
+80:20,Random Forest,5,True,True,0,0,8,14,PASS
+80:20,XGBoost,1,True,True,0,0,8,15,PASS
+80:20,XGBoost,2,True,True,0,0,8,15,PASS
+80:20,XGBoost,3,True,True,0,0,8,15,PASS
+80:20,XGBoost,4,True,True,0,0,8,15,PASS
+80:20,XGBoost,5,True,True,0,0,8,14,PASS
+70:30,Dummy Classifier,1,True,True,0,0,8,15,PASS
+70:30,Dummy Classifier,2,True,True,0,0,8,15,PASS
+70:30,Dummy Classifier,3,True,True,0,0,8,14,PASS
+70:30,Dummy Classifier,4,True,True,0,0,8,15,PASS
+70:30,Dummy Classifier,5,True,True,0,0,8,15,PASS
+70:30,Random Forest,1,True,True,0,0,8,15,PASS
+70:30,Random Forest,2,True,True,0,0,8,15,PASS
+70:30,Random Forest,3,True,True,0,0,8,14,PASS
+70:30,Random Forest,4,True,True,0,0,8,15,PASS
+70:30,Random Forest,5,True,True,0,0,8,15,PASS
+70:30,XGBoost,1,True,True,0,0,8,15,PASS
+70:30,XGBoost,2,True,True,0,0,8,15,PASS
+70:30,XGBoost,3,True,True,0,0,8,14,PASS
+70:30,XGBoost,4,True,True,0,0,8,15,PASS
+70:30,XGBoost,5,True,True,0,0,8,15,PASS

@@ -1,0 +1,9 @@
+Feature,Valid_Records,Q1,Q3,IQR,Lower_Bound,Upper_Bound,Lower_Outliers,Upper_Outliers,Total_Outliers,Outlier_Percentage
+Pregnancies,524,1.0,6.0,5.0,-6.5,13.5,0,2,2,0.3817
+Glucose,511,99.0,140.0,41.0,37.5,201.5,0,0,0,0.0
+BloodPressure,495,64.0,80.0,16.0,40.0,104.0,4,7,11,2.2222
+SkinThickness,380,22.0,36.0,14.0,1.0,57.0,0,1,1,0.2632
+Insulin,253,76.0,185.0,109.0,-87.5,348.5,0,13,13,5.1383
+BMI,514,27.8,36.475,8.675,14.7875,49.4875,0,8,8,1.5564
+DiabetesPedigreeFunction,537,0.246,0.645,0.399,-0.3525,1.2435,0,16,16,2.9795
+Age,536,24.0,41.0,17.0,-1.5,66.5,0,5,5,0.9328

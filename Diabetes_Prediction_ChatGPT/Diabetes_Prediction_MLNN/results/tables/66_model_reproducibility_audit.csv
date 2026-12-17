@@ -1,0 +1,11 @@
+Split,Model,Stage,File_Exists,Predictions_Identical,Probabilities_Identical,Model_Size_KB,Status
+80:20,Dummy Classifier,Baseline,True,True,True,1.63,PASS
+80:20,Random Forest,Baseline,True,True,True,1843.47,PASS
+80:20,XGBoost,Baseline,True,True,True,182.41,PASS
+80:20,Random Forest,Optimised,True,True,True,478.92,PASS
+80:20,XGBoost,Optimised,True,True,True,166.34,PASS
+70:30,Dummy Classifier,Baseline,True,True,True,1.63,PASS
+70:30,Random Forest,Baseline,True,True,True,1639.88,PASS
+70:30,XGBoost,Baseline,True,True,True,169.73,PASS
+70:30,Random Forest,Optimised,True,True,True,445.96,PASS
+70:30,XGBoost,Optimised,True,True,True,166.14,PASS

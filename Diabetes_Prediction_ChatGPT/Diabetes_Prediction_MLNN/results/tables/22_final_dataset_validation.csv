@@ -1,0 +1,13 @@
+Validation_Check,Status
+All predictors are numerical,PASS
+No missing target values,PASS
+Binary target labels,PASS
+No exact duplicate records,PASS
+No identical predictor records,PASS
+No conflicting target groups,PASS
+No negative predictor values,PASS
+No invalid zero measurements,PASS
+No physiologically impossible ages,PASS
+No infinite numerical values,PASS
+Target excluded from predictors,PASS
+Original dataset integrity preserved,PASS

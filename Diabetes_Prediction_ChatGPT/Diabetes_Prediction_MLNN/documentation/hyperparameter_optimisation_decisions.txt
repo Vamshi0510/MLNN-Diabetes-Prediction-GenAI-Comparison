@@ -1,0 +1,15 @@
+Hyperparameter Optimisation
+
+A computationally efficient randomised search was implemented.
+Eight candidates were evaluated per model and split configuration.
+Five-fold stratified cross-validation was retained.
+A total of 160 cross-validation fits were performed.
+The random state was fixed at 42.
+ROC-AUC was used as the primary selection metric.
+Search spaces focused on model complexity and regularisation.
+Preprocessing remained inside the classification pipelines.
+Test partitions were excluded from their corresponding model searches.
+The reduced search budget limits hyperparameter exploration.
+The selected parameters are the best among evaluated candidates.
+Cross-validation estimates may be optimistic after parameter selection.
+Held-out test evaluation is required for final performance assessment.

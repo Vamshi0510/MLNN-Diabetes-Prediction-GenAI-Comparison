@@ -1,0 +1,31 @@
+{
+    "model": "XGBoost",
+    "split": "80:20",
+    "random_state": 42,
+    "features": [
+        "Pregnancies",
+        "Glucose",
+        "BloodPressure",
+        "SkinThickness",
+        "Insulin",
+        "BMI",
+        "DiabetesPedigreeFunction",
+        "Age"
+    ],
+    "target": "Outcome",
+    "selection_metric": "ROC_AUC",
+    "validation_roc_auc": 0.8328626799557032,
+    "test_metrics": {
+        "Accuracy": 0.7467532467532467,
+        "Balanced_Accuracy": 0.741111111111111,
+        "Precision": 0.6190476190476191,
+        "Recall": 0.7222222222222222,
+        "Specificity": 0.76,
+        "F1_Score": 0.6666666666666666,
+        "ROC_AUC": 0.8083333333333333,
+        "Average_Precision": 0.7112453484369681,
+        "MCC": 0.46800784077976626
+    },
+    "dataset_sha256": "2ebd4e0a537735aef28b16509c9d0a053b90ffafb55f7833e9a26f9a95009b94",
+    "clinical_validation": false
+}

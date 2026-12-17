@@ -1,0 +1,6 @@
+Validation_Check,Status
+EDA excludes 80:20 test records,PASS
+EDA excludes 70:30 test records,PASS
+All eight predictors retained,PASS
+Both target classes retained,PASS
+Final dataset unchanged,PASS

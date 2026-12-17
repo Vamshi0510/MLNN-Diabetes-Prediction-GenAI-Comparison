@@ -1,0 +1,30 @@
+Model Interpretability
+
+Built-in feature importance is extracted from fitted models.
+Random Forest uses impurity-based feature importance.
+XGBoost uses its configured tree-based importance measure.
+These model-specific importance measures are not directly equivalent.
+
+Original measurements and corresponding missing indicators
+are aggregated for feature-level interpretation.
+
+Permutation importance measures the decrease in held-out ROC-AUC
+after randomly permuting an original predictor.
+
+Ten repetitions are used with random state 42.
+Permutation importance provides a common comparison method.
+
+Negative permutation importance values are retained.
+Correlated predictors may share or obscure predictive importance.
+
+Permutation variability represents repeated shuffling variability,
+not a statistical confidence interval.
+
+Feature importance indicates predictive contribution,
+not clinical causation.
+
+Held-out test interpretation is performed after final evaluation.
+No feature selection, model retraining, threshold adjustment
+or hyperparameter modification is performed.
+
+The models are experimental and not validated for clinical use.

@@ -1,0 +1,13 @@
+Data Cleaning and Leakage Prevention
+
+Inconsistent numerical formats were standardised.
+Text insulin zero values were treated as missing measurements.
+Negative and physiologically invalid zero measurements were treated as missing.
+A conservative maximum age threshold of 120 years was applied.
+Exact duplicate records were removed before train-test splitting.
+All remaining valid records and predictor variables were retained.
+Missing values were not imputed before train-test splitting.
+No statistical outlier removal or feature scaling was performed.
+Imputation will be fitted exclusively on training data within model pipelines.
+Cross-validation and hyperparameter optimisation will use training data only.
+Test data will remain excluded from model fitting and parameter selection.

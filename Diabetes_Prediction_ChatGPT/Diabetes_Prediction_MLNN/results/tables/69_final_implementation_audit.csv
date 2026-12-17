@@ -1,0 +1,19 @@
+Verification_Check,Status
+Original dataset integrity,PASS
+Saved cleaned dataset integrity,PASS
+All expected result tables available,PASS
+All expected visualisations available,PASS
+All original predictors retained,PASS
+Binary target verified,PASS
+No missing target values,PASS
+No duplicate records,PASS
+Both train-test configurations completed,PASS
+Five-fold cross-validation retained,PASS
+Random state verified,PASS
+All optimisation experiments completed,PASS
+All held-out evaluations completed,PASS
+All saved models reproducible,PASS
+All implementation validation stages passed,PASS
+Preferred model successfully saved,PASS
+Preferred model predictions reproduced,PASS
+Feature interpretability completed,PASS

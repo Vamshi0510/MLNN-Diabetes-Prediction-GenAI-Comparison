@@ -1,0 +1,17 @@
+Feature,Outcome,Class,Total_Records,Missing_Count,Missing_Percentage
+Pregnancies,0,Negative,350,8,2.2857
+Glucose,0,Negative,350,17,4.8571
+BloodPressure,0,Negative,350,27,7.7143
+SkinThickness,0,Negative,350,95,27.1429
+Insulin,0,Negative,350,181,51.7143
+BMI,0,Negative,350,13,3.7143
+DiabetesPedigreeFunction,0,Negative,350,0,0.0
+Age,0,Negative,350,1,0.2857
+Pregnancies,1,Positive,187,5,2.6738
+Glucose,1,Positive,187,9,4.8128
+BloodPressure,1,Positive,187,15,8.0214
+SkinThickness,1,Positive,187,62,33.1551
+Insulin,1,Positive,187,103,55.0802
+BMI,1,Positive,187,10,5.3476
+DiabetesPedigreeFunction,1,Positive,187,0,0.0
+Age,1,Positive,187,0,0.0
